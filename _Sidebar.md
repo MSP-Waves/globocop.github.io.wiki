@@ -1,3 +1,5 @@
++ [Wiki Home](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki)
+___
 + [New DJs]
     + [DJ Requirements]
         + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
