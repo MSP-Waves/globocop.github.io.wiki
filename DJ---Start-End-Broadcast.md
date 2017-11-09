@@ -31,12 +31,12 @@ In order to audio test, the DJ is asked to begin streaming and when prompted spe
 *This method may be used when normal schedule is interrupted. Alternatively, a different timed start may be agreed on.*
 
 ### 1 Timed Handover
-#### Step 1 Catch Stream
+#### Step 3 Catch Stream
 To ensure a smooth transition from one show to the next, the stream has to be *'caught'* and acknowledged by the OpsTeam no later than 10 minutes before scheduled show start unless otherwise agreed.
 
-#### Step 3 Start Recording (OBS)
+#### Step 4 Start Recording (OBS)
 
-#### Step 3 Start Show
+#### Step 5 Start Show
 The DJ will begin the showaudio 5 seconds to the hour. The MSP Waves engineer will transition the DJ Stream to ***live ON AIR.***
 Please note, There is a delay of several seconds between the DJ transmission and the live stream. This is broadcast standard.
 ___
@@ -45,7 +45,7 @@ If the show is scheduled to start at *03:00:00 (hh:mm:ss),* the DJ starts the sh
 ##### 👍  Illustration: 
 To start broadcast at the top of the hour, the broadcaster starts it's programme, talk, jingle, music, at 5 seconds before the top of the hour, i.e. 55 seconds. The MOBS transition to live occurs at the top of the hour, i.e. at 00 seconds.*
 ___
-#### Step 4 - Show End
+#### Step 6 - Show End
 The reverse works the same way:
 DJ stops audio at 55 seconds to the scheduled show end. 
 DJ ends stream 15 seconds after show end, i.e. 10 seconds past the hour.
