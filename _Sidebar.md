@@ -1,8 +1,6 @@
 + [New DJs]
     + [DJ Requirements]
-        + [Hardware]
-        + [Computer]
-        + [Software]
+        + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
         + [Hardware]
         + [Audio Equipment]
     + [Application for a Show]
