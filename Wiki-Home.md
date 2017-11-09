@@ -1,4 +1,4 @@
-# Welcome to the MSP-Waves.github.io wiki!
+# Welcome to the MSP-Waves Wiki!
 
 These pages serve as a document repository for MSP Waves Staff, DJs, New DJs and MSP Leadership.
 It consists of guides, processes, procedures, policies pertaining to MSP Waves Radio (the Station) and it's operations.
