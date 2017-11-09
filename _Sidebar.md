@@ -2,9 +2,9 @@
 ___
 + [New DJs]
     + [DJ Requirements]
-        + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
-        + [Hardware]
-        + [Audio Equipment]
+    + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
+    + [Hardware]
+    + [Audio Equipment]
     + [Application for a Show]
     + [Permit to Broadcast]
     + [OBS Installation Guide]
