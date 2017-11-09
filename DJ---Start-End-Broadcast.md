@@ -13,7 +13,7 @@ ___
 ___
 ## Handover Procedure
 ### Precept
-Every streaming DJ needs to make themselves known ***30 mins before their show*** in the [#show-handover channel](https://discord.gg/xdhybr5) on the MSPWaves OPS Discord server for handover coordination with incoming and outgoing DJ and Ops staff. 
+Every streaming DJ needs to make themselves known ***30 mins before their show*** in the [#show-handover channel](https://discord.gg/xdhybr5) on the MSPWaves Operations Discord server for handover coordination with incoming and outgoing DJ and MSP Waves staff. 
 ### Step 1 Report to MSP Waves
 The DJ in the #show-handover channel must tag the role **`@Show Handover Duty`** to summon an MSP Waves Operations engineer to establish communication for the handoff. 
 
