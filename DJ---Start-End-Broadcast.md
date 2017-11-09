@@ -23,7 +23,7 @@ In order to audio test, the DJ is asked to begin streaming and when prompted spe
 
 ***Important: Never start a stream without being explicitly asked by an MSP Waves Engineer to do so!***
 
-<sup>1: A seasoned and proved DJ is not requird to conduct an audio test.</sup>
+<sup>1: A seasoned and proven DJ is not requird to conduct an audio test. The DJ can, however, request and Audio check if desired.</sup>
 
 ## Handover Types
 - Timed Show Start (preferred) 
