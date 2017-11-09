@@ -1,7 +1,15 @@
-+ [Information for DJs]
-    + [Applying for a Show]
-    + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
++ [Information for New DJs]
+    + [DJ Requirements]
+        + [Hardware]
+        + [Computer]
+        + [Software]
+        + [Hardware]
+        + [Audio Equipment]
+    + [Application for a Show]
+    + [Permit to Broadcast]
     + [OBS Installation Guide]
++ [Information for existing DJs]    
+    + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
     + [Ways to watch/listen]
 + [Operations for Staff]
     + [Show Handover Instructions Staff]
