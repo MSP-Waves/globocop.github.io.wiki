@@ -37,13 +37,13 @@ To ensure a smooth transition from one show to the next, the stream has to be *'
 #### Step 4 Start Recording (OBS)
 
 #### Step 5 Start Show
-The DJ will begin the showaudio 5 seconds to the hour. The MSP Waves engineer will transition the DJ Stream to ***live ON AIR.***
+The DJ will begin the show audio 5 seconds to the hour. The MSP Waves engineer will transition the DJ Stream to ***live ON AIR.***
 Please note, There is a delay of several seconds between the DJ transmission and the live stream. This is broadcast standard.
 ___
 ##### 👍  Example
-If the show is scheduled to start at *03:00:00 (hh:mm:ss),* the DJ starts the show at *02:59:55 (hh:mm:ss)* by using https://time.is/UTC as the syncrhonized MSP Waves time.*
+If the show is scheduled to start at *03:00:00 (hh:mm:ss),* the DJ starts the show at *02:59:55 (hh:mm:ss)* by using https://time.is/UTC as the synchronized MSP Waves time.*
 ##### 👍  Illustration: 
-To start broadcast at the top of the hour, the broadcaster starts it's programme, talk, jingle, music, at 5 seconds before the top of the hour, i.e. 55 seconds. The MOBS transition to live occurs at the top of the hour, i.e. at 00 seconds.*
+To start broadcast at the top of the hour, the broadcaster starts it's programme, talk, jingle, or music at 5 seconds before the top of the hour, i.e. 55 seconds. The MOBS transition to live occurs at the top of the hour, i.e. at 00 seconds.*
 ___
 #### Step 6 - Show End
 The reverse works the same way:
@@ -71,7 +71,7 @@ ___
 - You will not be live on MSP Waves until OPS makes the switch with the MOBS on the handoff signal or agreed time to switch over.
 ___
 **Contingency**
-Use the "Backup" OBS Profile to go live. Upcoming DJ will receive instructions in [#show-handoff](ttps://discord.gg/xdhybr5) if contigency is required.
+Use the "Backup" OBS Profile to go live. Upcoming DJ will receive instructions in [#show-handoff](ttps://discord.gg/xdhybr5) if contingency is required.
 ___
 STAFF ONLY:
 ## Staff Trained and Operational
