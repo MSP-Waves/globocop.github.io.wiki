@@ -82,7 +82,7 @@ If the @mspwaves bot ever quits playing the stream in the MSP Waves Listening ch
 <sub>***Note: all commands starting with `mspw!` must be made in the #mspwaves-audience channel***</sub>
 1. First use `mspw!stream rtmp://localhost/live/live`, and if no response try `mspw!restart` to see if that fixes the problem
 2. `ssh  root@stream.mspwaves.com` in PuTTy or a terminal window <sub><b><i>NOTE: Don't share credentials with anyone!</b></i></sub>
-2. Use the command `tmux a` to bring up a nested terminal console
+2. Use the command `tmux a -t mspwaves` to bring up a nested terminal console
 3. Ensure you're in the `~/djbot/MusicBot` directory; if not, use `cd ~/djbot/MusicBot` to get into it
 4. Run the `python3 run.py` command to start the bot
     - If bot doesn't automatically join the MSP Waves Listening channel, use `mspw!summon` in Discord
