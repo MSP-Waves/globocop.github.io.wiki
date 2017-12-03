@@ -78,7 +78,8 @@ STAFF ONLY:
 ### Staff trained for Show Handover Duty:<br>
 > [name=r0nd0n] YES<br>
 > [name=globocop] YES<br>
-> [name=ma1neevent] Partially <br>
+> [name=meno] YES<br>
+> [name=ma1neevent] For emergency coverage only<br>
 > [name=crimsonclad] In Progress <br>
 
 ###### tags: `mspwaves` `msp-waves` `mspops` `PtB` `handover` `NDJ` `application`
