@@ -12,7 +12,7 @@ ___
     + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
     + [Ways to watch/listen]
 + [Tips & Tricks]
-    + [MSP-Waves Broadcast Tips Ep. 2 - Hot Mic]()
+    + [MSP-Waves Broadcast Tips Ep. 2 - Hot Mic](https://github.com/MSP-Waves/globocop.github.io/wiki/MSP-Waves-Broadcast-Tips-Ep.-2---Hot-Mic)
 ___
 + [MSP Waves Staff]
     + [Engineer Show Handover](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover)
