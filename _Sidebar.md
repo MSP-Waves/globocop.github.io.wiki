@@ -5,7 +5,7 @@ ___
     + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
     + [Hardware]
     + [Audio Equipment]
-    + [Application for a Show]
+    + [Application for a Show](https://github.com/MSP-Waves/globocop.github.io/wiki/NDJ---Application-for-new-show-new-DJ)
     + [Permit to Broadcast]
     + [OBS Installation Guide]
 + [Existing DJs]    
