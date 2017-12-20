@@ -260,7 +260,9 @@ SONG Outro: Bryan Adams - Heaven
 
 As *we can see,* I **added the links** to the file so that I could *easily refer* to them or share them during the show.
 
-<center>![](https://steemitimages.com/DQmYkG892uo9zqYENoHw9DF9VeGPmNBhGcJYCq9vbPTpD6g/image.png)</center>
+<center> ![](https://steemitimages.com/DQmYkG892uo9zqYENoHw9DF9VeGPmNBhGcJYCq9vbPTpD6g/image.png) </center>
+
+<br>
 
 ### Post Production
 Post-Production involves cutting any unwanted sections out of the show recording and submitting it to @r0nd0n for encore replays. 
@@ -284,6 +286,7 @@ ___
 [MSP/PAL on Discord](https://discord.gg/FDUjWvC)
 [Listening on Discord](https://discord.gg/VU72J8x)
 ___
-<center>![](https://steemitimages.com/DQmUVwv7GBv4XZk5kzDCMm6ykpxwvj8L3MGgHgWf7Td8Ui1/image.png)</center>
+
+<center> ![](https://steemitimages.com/DQmUVwv7GBv4XZk5kzDCMm6ykpxwvj8L3MGgHgWf7Td8Ui1/image.png) </center>
 
 `tags: mspwaves minnowsupport radio broadcast steemit`
