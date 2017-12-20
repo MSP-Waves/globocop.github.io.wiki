@@ -261,6 +261,7 @@ SONG Outro: Bryan Adams - Heaven
 As *we can see,* I **added the links** to the file so that I could *easily refer* to them or share them during the show.
 
 <center>![](https://steemitimages.com/DQmYkG892uo9zqYENoHw9DF9VeGPmNBhGcJYCq9vbPTpD6g/image.png)</center>
+
 ### Post Production
 Post-Production involves cutting any unwanted sections out of the show recording and submitting it to @r0nd0n for encore replays. 
 
