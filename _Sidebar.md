@@ -13,6 +13,7 @@ ___
     + [Ways to watch/listen]
 + [Tips & Tricks]
     + [20 Professional Tips for Radio-Presenters](https://github.com/MSP-Waves/globocop.github.io/wiki/MSP-Waves-Broadcast-Tips-Ep.-2---Hot-Mic)
+    + [Avoid Filler Words & Phrases](https://github.com/MSP-Waves/globocop.github.io/wiki/How-to-Avoide-Filler-Words-&-Phrases-Ep.-3) 
 ___
 + [MSP Waves Staff]
     + [Engineer Show Handover](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover)
