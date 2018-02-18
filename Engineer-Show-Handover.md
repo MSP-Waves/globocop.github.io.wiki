@@ -1,4 +1,4 @@
-# Duty and Show Handover Procedure for MSPWaves Operations Staff
+# Duty and Show Handover Procedure for MSP Waves Operations Staff
 
 **Process Owner:** *r0nd0n*<br>
 **Process Sponsor:** *globocop*
@@ -8,62 +8,59 @@
 ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
 
 ## 1 Operational Security
-OPSEC: Logon Details are given personally to each authorized and trained person individually. No logon details or server addresses must be divilged to anyone without prior authorization my the CTO or COO.
+OPSEC: Logon Details are given personally to each authorized and trained person individually. No logon details or server addresses must be divulged to anyone without prior authorization my the CTO or COO.
 
 ## 2 Expectations
 ### Engineer
-- All text communication for this process must takes place in the [MSP Waves Operations Discord server](https://discord.gg/GvAftSv).
-- If Discord is not operational, MSP-Waves Operations takes place on the *Telegram.org* platform.  Follow this [Invite Link](https://t.me/joinchat/EVPVAg2hKOTcJ2CcrU_UOQ)
-- The MPS-Waves engineer on hand-over duty is designated by the *Show Handover Duty* role.
-- A MSP-Waves engineer on hand-over duty who cannot fulfill duty must ensure cover. If no response via Discord, please call another engineer via Telegram.
+- All text communication for this process must take place in the [MSP Waves Operations Discord server](https://discord.gg/GvAftSv).
+- If Discord is not operational, MSP Waves Operations takes place on the *Telegram.org* platform.  Follow this [Invite Link](https://t.me/joinchat/EVPVAg2hKOTcJ2CcrU_UOQ)
+- The MSP Waves engineer on hand-over duty is designated by the *Show Handover Duty* role.
+- An MSP Waves engineer on hand-over duty who cannot fulfill duty must ensure cover. If no response via Discord, please call another engineer via Telegram.
 
 ### DJ
-- Each DJ to make themselves known by tagging **`@Show Handover Duty`**  ***30 mins before their show*** in the <a href="https://discord.gg/te2nQT4">**MSPWaves OPS room for handover coordination**</a> 
+- Each DJ to make themselves known by tagging **`@Show Handover Duty`** up to ***30 mins before their show*** in the <a href="https://discord.gg/te2nQT4">**MSPWaves OPS room for handover coordination**</a> 
 
 ## 3 Duties
 ### 1. MOBS (Master Open Broadcaster Software) Maintenance
-Until further notice, the MOBS must be restarted at least every 8 hours to avoid hanging during a show. 
+Until further notice, the MOBS must be restarted every 24 hours to avoid latency. 
 We have more than one MOBS server for contingency purposes. Server 1 is assumed until otherwise advised in the MOBS Status channel on Discord.
  
 #### Procedure
-1. Log into the MOBS via VNC
+1. Log into the MOBS via RDP (Credentials in #show-handover-resources)
 2. Stop the stream
 3. Close OBS
 4. Wait 5 seconds
 5. Open OBS
 6. Start stream
-7. Verify that Discord Radio Botty is broadcasting. Please see also [Section 4 - Discord Stream Bot](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover/_edit#4-discord-stream-bot-instructions)
+7. Verify that Discord Radio Bot is broadcasting. Please see also [Section 4 - Discord Stream Bot](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover/_edit#4-discord-stream-bot-instructions)
 
 ### Show Handover for Engineers
-Any trained MSP-Waves engineer is expected to be available at agreed times and handle show handover duties and technical support during this time.
+Any trained MSP Waves engineer is expected to be available at agreed times and handle show handover duties and technical support during this time.
 #### Procedure
 1. Coordinate with upcoming DJ in #show-handover channel to determine handover signal.
 - Handover Signals (Choose for both start *and* end of show):
     - **Preferred**: DJ and OPS agree on exact hh:mm:ss UTC to begin the show via https://time.is/UTC
     - On-Air DJ signals "Now LIVE: [Upcoming DJ]" in #mspwaves-audience at the moment of signing off on-air. 
-2. VNC into Master OBS Server(MOBS)10-15 mins before handoff
+2. RDP into Master OBS Server(MOBS) 10-15 mins before handoff
 
-3. Check LIVE time on the bottom-right of OBS to ensure 9 hr mark doesn't occur during upcoming show (Restart OBS if it does)
+3. Check LIVE time on the bottom-right of OBS to ensure 24 hr mark doesn't occur during upcoming show (Consider restarting OBS if it does)
 
-4. Tell upcoming DJ to Start Streaming to MSP Waves OBS profile at least **5 mins *before*** start time, 15 mins before if audio needs checked.
+4. Tell upcoming DJ to Start Streaming to their Default MSP Waves OBS profile at least **5 mins *before*** start time, at least 15 mins before if audio needs checked.
 
-5. On MOBS: Select the upcoming show name from the scene list in OBS (ordered chronologically per schedule)
+5. On MOBS: Select the dj's name from the scene list in OBS (ordered alphabetically)
 
 6. Confirm with DJ they have started stream
-    - 6.1 If the OBS Preview (left screen)remains black for 20 secs after confirmation, refresh VLC feed by selecting the "[dj] stream" Source, clicking the gear below, and first selecting "Stop when not visible, restart when visible", then "Always play even when not visible" 
+    - 6.1 If the OBS Preview (left screen)remains black for 20 secs after confirmation, refresh VLC source by selecting the "[dj] stream" Source, clicking the gear below, and first selecting "Stop when not visible, restart when visible", then "Always play even when not visible" 
     - 6.2. If Preview is still black after another 20 secs, open VLC>Tools>Preferences>Video tab>Output dropdown menu, and select either "XVideo output (XCB)" or "X11 video output(XCB)" (whichever one isn't selected upon opening). Hit save and cycle the [dj] stream Source again.
-    - 6.3 If Preview is still black, ssh into our nginx VPS, run htop (sort by cpu), and confirm the ffmpeg stream is receiving the secret key i.e "ffmpeg -i rtmp://localhost/live/jfI3INe2vnP -threads..."
+    - 6.3 If Preview is still black, open the feed locally on your computer with VLC with the appropriate rtmp address in #show-handover-resources. If you have their feed on your local computer, repeat steps 6.1 and 6.2
 
-7. Once DJ feed appears in OBS Preview (resize to fit to screen if necessary), remind Upcoming DJ know in DM to watch for "Off to you [Upcoming DJ]" in the #mspwaves-audience channel as cue to start show
-
-8. Count 5 secs after seeing "Off to you [Upcoming DJ]" cue, and hit the Transition button to the right of Preview (Upcoming DJ is now On-Air DJ)
-    - However, it is preferable if you agree on the exact time to start brodcast and go-live. This should eliminate any GAP/dead air.
+7. Once DJ feed appears in OBS Preview (resize to fit to screen if necessary), wait until agreed time and push live (usually 5 seconds until the hour)
 
 9. Adjust [dj] stream volume in Mixer if necessary, mute other volume sources
 
-10. Open Discord, and, using the On-Air-DJ account, change assign the On-Air DJ server role to Active DJ by right-clicking the DJ's name and selecting it from the roles listed. Remove the role for the DJ going off-air if applicable and assign upcoming DJ or Backfill to the role.
+10. Open Discord and assign the On-Air DJ server role to Active DJ by right-clicking the DJ's name and selecting it from the roles listed. Remove the role for the DJ going off-air if applicable and assign upcoming DJ or Backfill to the role.
 
-11. Close VNC connection until next handoff
+11. Close RDP connection until next handoff
 
 👍  **Contingency**
 If for some reason the above steps cannot be accomplished:
