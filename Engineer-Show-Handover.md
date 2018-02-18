@@ -74,11 +74,13 @@ If for some reason the above steps cannot be accomplished:
 
 If the @mspwaves bot ever quits playing the stream in the MSP Waves Listening channel, do these following steps:
 <sub>***Note: all commands starting with `mspw!` must be made in the #mspwaves-audience channel***</sub>
-1. First use `mspw!stream rtmp://localhost/live/live`, and if no response try `mspw!restart` to see if that fixes the problem
-2. `ssh  root@stream.mspwaves.com` in PuTTy or a terminal window <sub><b><i>NOTE: Don't share credentials with anyone!</b></i></sub>
-2. Use the command `tmux a -t mspwaves` to bring up a nested terminal console
-3. Ensure you're in the `~/djbot/MusicBot` directory; if not, use `cd ~/djbot/MusicBot` to get into it
-4. Run the `python3 run.py` command to start the bot
+1. First use `mspw!np` to see if it is playing **live**, if not use `mspw!stream rtmp://stream.mspwaves.com/live/live`
+2. If no response try `mspw!restart` and repeat step 1.
+3. If the bot doesn't rejoin the voice channel, or doesn't respond after restarting from discord, use `ssh  tech@stream.mspwaves.com` in PuTTy or a terminal window (password can be found in #show-handover-resources on the Ops discord server) <sub><b><i>NOTE: Don't share credentials with anyone!</b></i></sub>
+4. Use the command `tmux a -t mspwaves` to bring up a nested terminal console
+5. If the bot is running, use ***ctrl+c*** to stop the running process
+6. Ensure you're in the `~/djbot/MusicBot` directory; if not, use `cd ~/djbot/MusicBot` to get into it
+7. Run the `sudo ./runbot_linux.sh` command to start the bot
     - If bot doesn't automatically join the MSP Waves Listening channel, use `mspw!summon` in Discord
     - If bot doesn't automatically start playing the stream, use:
  `mspw!stream rtmp://localhost/live/live` in Discord to start it. 
@@ -90,8 +92,7 @@ Staff with vnc access and trained are
 > r0nd0n YES <br>
 > globocop YES <br>
 > ma1neevent Trained but not avail, except in emergency<br>
-> crimsonclad<br>
-> MenO<br>
+> MenO YES<br>
 
 ###### tags: `mspwaves` `ops` `operations` `mspops` `handover`
 
