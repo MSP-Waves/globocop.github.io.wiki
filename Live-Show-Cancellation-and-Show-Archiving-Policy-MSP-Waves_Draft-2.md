@@ -18,7 +18,7 @@ When a Live-Show is canceled, a couple of things must happen:
 
 This process requires time and additional resources.
 
-### Reasons
+### Live-Show Cancellation Reasons
 While DJs have a responsibility to deliver their weekly Live-Show, we understand that this is not always possible. 
 
 We are not listing acceptable reasons for a show cancellation because we expect every DJ to wanting to do their show and only to cancel when absolutely necessary. 
@@ -26,12 +26,14 @@ We are not listing acceptable reasons for a show cancellation because we expect 
 Here are the simple policies which are in effect from the moment of its application.
 
 - Every Live-Show must on an ongoing basis make three recent recordings in mp4 format available to the MSP Waves Ops team via mega.nz. Mega.nz has a free service which allows for up to 50 GBs storage. Mega.nz is also the fastest way that the Operations team can add any recording to its archives.
+
 #### Steps:
 - Create a show-archive folder on mega.nz and share this link on the Operations Server #recorded-rebroadcasts.
   - Please do not send dlive, youtube or any other hosting service links, as downloads are cumbersome and often deliver an inconsistent quality that is not necessarily suitable for re-broadcast.
 - Record your show via OBS or other means at the time of the broadcast. 
   - If OBS is used, we suggest recording in mkv file format and remux the recording to mp4 once the recording is finalized. 
-  - The naming convention of your show recording file should be *show-name_date(MM-dd-yyy)*.
+  - The naming convention of your show recording file should be 
+`*show-name_MM-dd-yyy.*`
 - Upload any new recording to the mega.nz link you have provided immediately after the show but prior to the beginning of your next scheduled live-show.
 
 This will allow the Operations team to broadcast a recording at the best possible quality on short notice,
