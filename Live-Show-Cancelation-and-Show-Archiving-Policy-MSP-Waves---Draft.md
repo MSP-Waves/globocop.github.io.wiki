@@ -1,5 +1,5 @@
 ## Purpose
-This policy document defines the norms that govern Live-Show cancellations on MSP Waves.
+This policy document defines the norms that govern Live-Show cancellations and show archive provision on MSP Waves.
 
 ## Necessity of a Live-Show Cancelation Policy
 The MSP Waves team is proud to present a nearly consecutive programming schedule for a consistent listening experience to our audience. We are proud to host such able DJ talent and server our audience.
