@@ -1,7 +1,7 @@
 ## Purpose
 This policy document defines the norms that govern Live-Show cancellations and show archive provision for any MSP Waves hosted Live-Show.
 
-## Necessity of a Live-Show Cancelation Policy
+## Necessity of a Live-Show Cancellation Policy
 The MSP Waves team is proud to present a nearly consecutive programming schedule for a consistent listening experience to our audience. We are proud to host such able DJ talent and server our audience.
 
 Many listeners have become accustomed to our consistent schedule. Expectations are set. Sometimes we fail to meet these expectations when Live-Shows are canceled. In these cases, we may hear from listeners who express disappointment when Live-Shows are canceled for any reason. 
@@ -42,7 +42,7 @@ As a general rule, MSP Waves requires notification as soon as it is clear that t
 
 #### Retiring a Show
 Where a DJ cancels a show 4? consecutive times, MSP Waves reserves the right to cancel that show permanently.
-We will, however, ask to discuss the reasons/motivation of any DJ when 3 consecutive shows are canceled. We would also offer to assist with alternatives to show cancellation where possible. However, it would be prefeable for any DJ to seek alternatives proactively. 
+We will, however, ask to discuss the reasons/motivation of any DJ when 3 consecutive shows are canceled. We would also offer to assist with alternatives to show cancellation where possible. However, it would be preferable for any DJ to seek alternatives proactively. 
 
 ### Alternatives to Show Cancelation
 - Someone else hosts the show stream for the DJ if the DJ could host remotely.
