@@ -21,7 +21,7 @@ This process requires time and additional resources.
 ### Reasons
 While DJs have a responsibility to deliver their weekly Live-Show, we understand that this is not always possible. 
 
-We are not listing acceptable reasons for a show cancelation because we expect every DJ to wanting to do their show and only to cancel when absolutely necessary. 
+We are not listing acceptable reasons for a show cancellation because we expect every DJ to wanting to do their show and only to cancel when absolutely necessary. 
 
 Here are the simple policies which are in effect from the moment of its application.
 
@@ -36,7 +36,7 @@ Here are the simple policies which are in effect from the moment of its applicat
 
 This will allow the Operations team to broadcast a recording at the best possible quality on short notice,
 
-### Cancelation Notification Period
+### Cancellation Notification Period
 
 As a general rule, MSP Waves requires notification as soon as it is clear that the DJ cannot host a show but ***at least 2 hours before scheduled show start.***. The sooner, the better for all parties.
 
@@ -44,7 +44,7 @@ As a general rule, MSP Waves requires notification as soon as it is clear that t
 Where a DJ cancels a show 4? consecutive times, MSP Waves reserves the right to cancel that show permanently.
 We will, however, ask to discuss the reasons/motivation of any DJ when 3 consecutive shows are canceled. We would also offer to assist with alternatives to show cancellation where possible. However, it would be preferable for any DJ to seek alternatives proactively. 
 
-### Alternatives to Show Cancelation
+### Alternatives to Show Cancellation
 - Someone else hosts the show stream for the DJ if the DJ could host remotely.
 - Provide a backup DJ who will deliver the Show for you on your behalf.
 
