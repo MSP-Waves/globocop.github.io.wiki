@@ -12,6 +12,7 @@ ___
     + [OBS Installation Guide]
 + [Existing DJs]    
     + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
+    + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
     + [Ways to watch/listen]
 + [Tips & Tricks]
     + [Production & Time Management](https://github.com/MSP-Waves/globocop.github.io/wiki/Tips-Ep.-1---Production-&-Time-Management)
@@ -20,6 +21,7 @@ ___
 ___
 + [MSP Waves Staff]
     + [Engineer Show Handover](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover)
+
     + [Architecture]
     + [Ways to watch/listen]
 + [MSP Waves Financials]
