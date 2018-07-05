@@ -1,7 +1,6 @@
 + [Wiki Home](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki)
 ___
 + [Drafts]
-    + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves_Draft-2)
 + [New DJs]
     + [DJ Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ-Requirements,-Expecations,-Capability)
     + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
@@ -13,6 +12,7 @@ ___
 + [Existing DJs]    
     + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
     + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
+    + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves_Draft-2))
     + [Ways to watch/listen]
 + [Tips & Tricks]
     + [Production & Time Management](https://github.com/MSP-Waves/globocop.github.io/wiki/Tips-Ep.-1---Production-&-Time-Management)
