@@ -12,7 +12,6 @@ ___
     + [OBS Installation Guide]
 ___
 + [Existing DJs]  
-    + [EOD/SOD & Handover Procedures](https://github.com/MSP-Waves/globocop.github.io/wiki/Start-of-Day-(SoD)---End-of-Day-(EoD)-MSPW-Operations-Procedure)  
     + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
     + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves)
     + [Ways to watch/listen]
@@ -22,8 +21,7 @@ ___
     + [Avoid Filler Words & Phrases](https://github.com/MSP-Waves/globocop.github.io/wiki/How-to-Avoide-Filler-Words-&-Phrases-Ep.-3) 
 ___
 + [MSP Waves Staff]
-
-
+    + [EOD/SOD & Handover Procedures](https://github.com/MSP-Waves/globocop.github.io/wiki/Start-of-Day-(SoD)---End-of-Day-(EoD)-MSPW-Operations-Procedure)  
     + [Architecture]
     + [Ways to watch/listen]
 + [MSP Waves Financials]
