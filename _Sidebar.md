@@ -1,6 +1,7 @@
 + [Wiki Home](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki)
 ___
 + [Drafts]
+    + [Dos and Don'ts Draft]https://github.com/MSP-Waves/globocop.github.io/wiki/DJ---Do's-and-Dont's
 + [New DJs]
     + [DJ Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ-Requirements,-Expecations,-Capability)
     + [System Requirements](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/System-Requirements)
