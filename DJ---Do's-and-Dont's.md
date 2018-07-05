@@ -2,7 +2,7 @@
 
 ## Question:
 Should every DJ create a show account?
-> [name=globocop] I am not sure it is necessary. It takes time to build up reputation, SP, Followers. An overhead for DJs, and I am noticing with @godwaves.
+> [name=globocop] I am not sure it is necessary. It takes time to build up reputation, SP, Followers. An overhead for DJs, as I am noticing with @godwaves.
 
 ## Don'ts
 - Don't say "radio" with MSP Waves spots
