@@ -21,10 +21,11 @@ ___
     + [Avoid Filler Words & Phrases](https://github.com/MSP-Waves/globocop.github.io/wiki/How-to-Avoide-Filler-Words-&-Phrases-Ep.-3) 
 ___
 + [MSP Waves Staff]
-    + [Engineer Show Handover](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover)
+
 
     + [Architecture]
     + [Ways to watch/listen]
 + [MSP Waves Financials]
 + [Archived/Retired]
     + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
+    + [Engineer Show Handover](https://github.com/MSP-Waves/globocop.github.io/wiki/Engineer-Show-Handover)
