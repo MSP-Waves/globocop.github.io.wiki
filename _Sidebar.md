@@ -11,7 +11,8 @@ ___
     + [Permit to Broadcast]
     + [OBS Installation Guide]
 ___
-+ [Existing DJs]    
++ [Existing DJs]  
+    + [EOD/SOD & Handover Procedures](https://github.com/MSP-Waves/globocop.github.io/wiki/Start-of-Day-(SoD)---End-of-Day-(EoD)-MSPW-Operations-Procedure)  
     + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
     + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves)
     + [Ways to watch/listen]
