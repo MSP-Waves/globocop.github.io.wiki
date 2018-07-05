@@ -9,10 +9,11 @@ ___
     + [Application for a Show](https://github.com/MSP-Waves/globocop.github.io/wiki/NDJ---Application-for-new-show-new-DJ)
     + [Permit to Broadcast]
     + [OBS Installation Guide]
+___
 + [Existing DJs]    
     + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
     + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
-    + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves_Draft-2))
+    + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves)
     + [Ways to watch/listen]
 + [Tips & Tricks]
     + [Production & Time Management](https://github.com/MSP-Waves/globocop.github.io/wiki/Tips-Ep.-1---Production-&-Time-Management)
