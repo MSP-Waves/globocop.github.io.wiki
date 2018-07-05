@@ -12,7 +12,6 @@ ___
     + [OBS Installation Guide]
 ___
 + [Existing DJs]    
-    + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
     + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
     + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves)
     + [Ways to watch/listen]
@@ -27,3 +26,5 @@ ___
     + [Architecture]
     + [Ways to watch/listen]
 + [MSP Waves Financials]
++ [Archived/Retired]
+    + [Show Handover Instructions DJ](https://github.com/MSP-Waves/MSP-Waves.github.io/wiki/DJ---Start-End-Broadcast)
