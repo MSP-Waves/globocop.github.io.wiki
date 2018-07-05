@@ -19,4 +19,4 @@ Should every DJ create a show account?
 - Undertake your own Soundcheck ahead of show start [Link Sound Check Doc](linkme)
 
 ## Guidelines for missed shows
-[Link to Show Cancellation Policy](linkme)
+[Link to Show Cancellation Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves)
