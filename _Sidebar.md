@@ -14,7 +14,6 @@ ___
 + [Existing DJs]  
     + [Sound Check Guide for DJs](https://github.com/MSP-Waves/globocop.github.io/wiki/Sound-Check-Guidelines-for-DJs)
     + [Live-Show-Cancelation-and-Show-Archiving-Policy](https://github.com/MSP-Waves/globocop.github.io/wiki/Live-Show-Cancellation-and-Show-Archiving-Policy-MSP-Waves)
-    + [Ways to watch/listen]
 + [Tips & Tricks]
     + [Production & Time Management](https://github.com/MSP-Waves/globocop.github.io/wiki/Tips-Ep.-1---Production-&-Time-Management)
     + [20 Professional Tips for Radio-Presenters](https://github.com/MSP-Waves/globocop.github.io/wiki/MSP-Waves-Broadcast-Tips-Ep.-2---Hot-Mic)
