@@ -26,7 +26,8 @@ Instance two: Live to Dlive (Dlive OBS)
 ## EoD Checklist
 1. Enable Azura Webhooks
 2. End Dlive broadcast.
-3. Check Next Show Schedule is accurate (date/time) and correct if necessary
+3. Check Next Show Countdown source is accurate (date/time) and correct if necessary
+![Next Show Countdown source](https://cdn.steemitimages.com/DQmW3hmsRnJ76QvcEDjWh211DvjCEGQscCjmqy8VQYwxJKK/99(138).png)
 
 
 
