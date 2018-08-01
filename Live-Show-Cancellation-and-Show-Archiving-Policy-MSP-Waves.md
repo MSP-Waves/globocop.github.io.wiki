@@ -43,8 +43,8 @@ Following these policies will allow the Operations team to broadcast a recording
 As a general rule, MSP Waves requires notification as soon as it is clear that the DJ cannot host a show but ***at least 2 hours before scheduled show start.***. The sooner, the better for all parties.
 
 #### Retiring a Show
-Where a DJ cancels a show 4? consecutive times, MSP Waves reserves the right to cancel that show permanently.
-We will, however, ask to discuss the reasons/motivation of any DJ when 3 consecutive shows are cancelled. We would also offer to assist with alternatives to show cancellation where possible. However, it would be preferable for any DJ to seek alternatives proactively. 
+When a DJ misses more than 30% of their last 10 shows, MSP Waves reserves the right to cancel that show permanently.
+We will, however, ask to discuss the reasons/motivation of any DJ when this happens and try to take that into account. We would also offer to assist with alternatives to show cancellation where possible. However, it would be preferable for any DJ to seek alternatives proactively. 
 
 ### Alternatives to Show Cancellation
 - Someone else hosts the show stream for the DJ if the DJ could host remotely.
