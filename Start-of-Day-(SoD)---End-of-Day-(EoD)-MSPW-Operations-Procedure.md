@@ -38,7 +38,8 @@ Each day has its own Steemix scene, which is based on the master Steemix templat
 In order to check the current countdown source, select that day's SteeMix scene and look at the date under *The stream will start* . If this date is in the past or not otherwise accurate, carefully correct the date in the countdown source by going to the properties of the source and adjusting the date values in the string. Take care not to edit any other value inside the string. 
 
 Confirm accuracy of change by looking at the overlay, which dynamically updates beside the *Next Show* announcement.
-
+Here's a video which shows the process:
+https://cdn.discordapp.com/attachments/389579882931290122/474181105592041472/stream-countdown.mp4
 ### 2. Stop/Start MOBS Stream
 
 1. Confirm that no DJ is currently streaming. If MOBS stops streaming while a DJ streams the DJ stream will go live on Twitch. If this happens, have DJ end stream, start MOBS stream, then have DJ start stream.
