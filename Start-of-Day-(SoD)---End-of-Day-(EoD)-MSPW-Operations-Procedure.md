@@ -50,27 +50,14 @@ https://cdn.discordapp.com/attachments/389579882931290122/474181105592041472/str
 3. Start stream again and ensure it is *green*.
 
 
-### 3. Prepare Dlive post
-Firefox on MOBS has serveral open tabs, one of which is Dlive.io account. Its purpose is to publish an @msp-waves post on Dlive.io. The account should be logged in.
-
-Considering any possible schedule changes (Ops server, #schedule-changes), copy the appropriate content from the text file template located on MOBS desktop folder named DLIVE SHOWS and paste it into the new Dlive post, adding headline, image (also on desktop), and use tags `mspwaves` `msp-waves` `minnowsupport` for each post. The post should not be published until 10 minutes before first show.
-
-### 4. Dlive Stream Start - This step is no longer valid. Refer to VIMM procedure in OPS Server.
-Once the Dlive post has been published and given ETA< 10 minutes to live show, *OBS 2* can start its stream. 
-
-Confirm that the Dlive post is broadcasting.
-
-Procedures 3 and 4 are also necessary when Dlive fails during Live Shows
-
-
-### 5. Azura Webhooks
+### 3. Azura Webhooks
 This service provides Steemix Announcements on overlay and in Discord.
 
 While Steemix is running 24x7 in the background, Steemix Webhooks must be disabled during any live show, as they otherwise disrupt the audience channels with irrelevant Steemit song announcements.
 
 The Azura Website should be already logged-in. If error 500 occurs while trying to enable/disable, hit the back button twice, refresh, and sign in with auto-filled fields if necessary.
 
-### 6. Sound Check Quality Control
+### 4. Sound Check Quality Control
 As a general rule, every DJ has the primary responsibility to check their own OBS stream. However, it is useful to provide a quality control, particularly for newer DJs or those whose audio quality is not consistent.
 
 1. After receiving mention in #show-handover, go to #show-handover-resources and copy current DJ stream URL. 
@@ -89,19 +76,19 @@ As a general rule, every DJ has the primary responsibility to check their own OB
 
 8. Stop/Exit VLC
 
-### 7. DJ On Air Show role
+### 5. DJ On Air Show role
 1. Just before Go-Live, assign the upcoming DJ the on-air role. This can only be done if you are a *Mover of All Roles*. If you are not, please ask a PAL Moderator or globocop to assist.
 
 2. Unassign any outgoing DJ the On Air role where applicable.
 
-### 8. SPAM
+### 6. SPAM
 The Discord spam alerts show subscribers and certain channels, in which the show announcements (spam) is placed, to the start of a live show.
 
 Normally, @jesse2you is taking care of SPAM. There are instances where he is not available. Jesse will usually signal in the show-handover room that he is taking care of Spam.
 
 The Spam template is located on Hackmd.io. The link is on the Ops Discord server #show-handover-resources. Copy the appropriate show text and paste it in #general on PAL and any other room noted above each show template.
 
-### 9. Monitoring
+### 7. Monitoring
 Monitor DLive for sound quality and continuation while keeping an eye/ear on Discord.
 
 ## Fixes
@@ -109,8 +96,8 @@ Monitor DLive for sound quality and continuation while keeping an eye/ear on Dis
 A known bug that happens when DJs drop network frames causes the audio to degrade noticeably. Simply cycle the "default (dj) stream" source on OBS to fix. Video Related:
 https://cdn.discordapp.com/attachments/360110978878275584/421095310019002370/cycle-the-source.mp4 
 
-#### Dlive stops
-If Dlive dies, please go to Procedure SoD 3 and 4.
+#### VIMM not live 
+Please refer to VIMM SSH instructions on OPS Server.
 
 ### Discord Bot Issues
 #### Sound stops
@@ -146,11 +133,7 @@ ___
 ### 1. Enable Azura Webhooks
 Please see SoD 5 for procedure.
 
-### 2. Stop Dlive
-In order to stop Dlive, simply stop the *OBS Instance 2* stream. Go to Dlive and confirm that the broadcast has ended
-
-
-### 3. Check Next Show Countdown
+### 2. Check Next Show Countdown
 This is a double check that should be in our Operations DNA. Please see SoD 1.
 
 ___
