@@ -14,14 +14,15 @@ Instance two: Live to Dlive (Dlive OBS)
 
 ## SoD Checklist
 1. MOBS Steemix Scene Countdown Timer
-2. Stop/Start main OBS stream to reset latency
-3. Prepare Dlive Post
+2. Stop/Start main OBS stream to reset latency (make sure no DJ is streaming or that stream will go live!)
+3. Prepare Dlive Post (no longer necessary - auto creation via VIMM)
 4. Provide Sound Check quality control where appropriate and requested
 5. 10 mins before the first live show, start stream on Dlive OBS (DLIVE Scene Collection and DLIVE Profile)
 6. 1-5 minutes before Show Start: Disable Azura PAL Webhooks
 7. 0-1 minute before Show-start, assign DJ On Air Show role
 8. Confirm SPAM is taken care of, if not, take responsibility for Spam by doing or delegating.
 9. Monitor throughout broadcast on both Dlive and Discord for any problems.
+10. Start VIMM if not running following guide in OPS Server # Show Handover Resources channel
 
 ## EoD Checklist
 1. Enable Azura Webhooks
