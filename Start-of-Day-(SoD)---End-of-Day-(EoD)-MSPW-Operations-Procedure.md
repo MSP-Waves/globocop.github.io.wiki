@@ -26,7 +26,7 @@ Instance two: Live to Dlive (Dlive OBS)
 
 ## EoD Checklist
 1. Enable Azura Webhooks
-2. End Dlive broadcast.
+2. End Dlive broadcast. (This step is no longer valid).
 3. Check Next Show Countdown source is accurate (date/time) and correct if necessary
 ![Next Show Countdown source](https://cdn.steemitimages.com/DQmW3hmsRnJ76QvcEDjWh211DvjCEGQscCjmqy8VQYwxJKK/99(138).png)
 
@@ -55,7 +55,7 @@ Firefox on MOBS has serveral open tabs, one of which is Dlive.io account. Its pu
 
 Considering any possible schedule changes (Ops server, #schedule-changes), copy the appropriate content from the text file template located on MOBS desktop folder named DLIVE SHOWS and paste it into the new Dlive post, adding headline, image (also on desktop), and use tags `mspwaves` `msp-waves` `minnowsupport` for each post. The post should not be published until 10 minutes before first show.
 
-### 4. Dlive Stream Start
+### 4. Dlive Stream Start - This step is no longer valid. Refer to VIMM procedure in OPS Server.
 Once the Dlive post has been published and given ETA< 10 minutes to live show, *OBS 2* can start its stream. 
 
 Confirm that the Dlive post is broadcasting.
